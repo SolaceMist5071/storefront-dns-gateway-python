@@ -1,0 +1,19 @@
+# storefront-dns-gateway-python
+
+> A typed Python storefront DNS release workflow using one gateway.
+
+## What this repository proves
+
+User outcome: Publishes checkout DNS records from a zone returned by domain creation.
+Use case: storefront DNS release
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `POST /v1/dns/domain/add`
+
+Infrai capabilities used: dns.domain.add, dns.record.upsert, dns.record.list
+Runnable entry points: see README.md
+Verification sources: `tests/test_storefront_dns.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
